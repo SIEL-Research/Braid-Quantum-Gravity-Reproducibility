@@ -14,10 +14,20 @@ The paper and the reproduction package have different roles:
 The [preprint series is archived on Zenodo](https://doi.org/10.5281/zenodo.23047902).
 Use the version-specific paper record for manuscript citations.
 
-## Start with version 1.2
+## Version 1.3 free-wall sector
+
+The [free-wall reproduction guide](reproduction/v1.3/README.md) maps equations
+W1–W9 and E1–E4 to executable checks. It covers phase clocks, shear, the
+stretch–tilt commutator, lower-wall work and the comparisons in Appendix C.
+From the repository root with Python 3.12:
+
+    python -m pip install -r reproduction/v1.3/requirements.txt
+    python reproduction/v1.3/verify.py
+
+## Version 1.2 interior and finite-source results
 
 The [complete v1.2 theorem and evidence index](reproduction/v1.2/THEOREM_EVIDENCE_INDEX_v1.2.md)
-covers every slot in the current manuscript's Appendix C and C.1. Each row
+covers every slot in the v1.2 manuscript's Appendix C and C.1. Each row
 gives the current paper locator and the public route to its source, proof,
 code, or open obligation. The [v1.2 reproduction instructions](reproduction/v1.2/README.md)
 give the commands for the exact checks.

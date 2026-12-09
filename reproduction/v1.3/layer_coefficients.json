@@ -1,0 +1,10 @@
+{
+  "shear_coefficients": {
+    "vyy": "C*K - C*j1 - C*k - C*q1 + K*c - c**2*j1*k*rho + 3*c*j1 + c*k - c*q1 - j1*k*rho",
+    "vyz": "K - c*j1*k*rho + j1 - q1",
+    "vzz": "-j1*k*rho",
+    "vy": "-(-C*K - C*j1 + C*k + C*q1 - K*c + 2*c**2*j1*k*rho - c*j1*k*rho - c*j1 - c*k + c*q1)/2",
+    "vz": "-c*j1*k*rho/2",
+    "j0": "2*c*j1"
+  }
+}

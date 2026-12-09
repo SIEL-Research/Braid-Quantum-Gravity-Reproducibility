@@ -1,0 +1,362 @@
+{
+  "two_clocks": {
+    "wall": {
+      "high_T23": "J*rho*(2*b*y + 1)",
+      "T02": "b*(-J*bu*y**2 + Ju*b*y**2 + b*mu*rho*y**2 - 1)",
+      "T13": "-J*bu*y**2 - Ju*b*y**2 - b*mu*rho*y**2 - rho + 1"
+    },
+    "potential": {
+      "primitive": "kappa*integral(p*delta(m)+k*delta(U))",
+      "m": "U_prime*b"
+    },
+    "algebra": {
+      "geometric_clock_commutator": "h*g'-g*h'",
+      "Poisson_labels": [
+        "g*h'-h*g'",
+        "(g*f)'-(h*j)'"
+      ],
+      "example_geometric_output": "eta**2"
+    }
+  },
+  "order": {
+    "finite_phase_difference": "S*(exp(T) - 1)",
+    "finite_high_z_T23_difference": "2*S*mu*(1 - exp(T))*exp(T)",
+    "formal_pure_clock_output_at_seed": "2*(1-2*mu*y*z)*(h*g_prime-g*h_prime)*partial_v"
+  },
+  "translated": {
+    "coframe_slope": "b2-b1",
+    "edge_slope": "(b2-b0)/2",
+    "forward_T01": "-k*rho*(b0 - 2*b1 + b2)/2",
+    "affine_transfer": {
+      "extra_V_y": "C*K - C*q - b*c*j*k*rho + c*j + k*(-C + c)",
+      "extra_V_z": "-c*j*k*rho"
+    },
+    "wall": {
+      "upper_T23_density": "J*rho*(2*b*y + c + 1)",
+      "finite_upper_density_difference": "-2*S*mu*(n(u) + exp(T))*(exp(T) - 1)",
+      "identity_phase_response": "-2*mu*(1+c)*W",
+      "fixed_shape_density_clock_charge": "2*mu*(rho+n)*r_t-(r_c-J*r_t)'"
+    }
+  },
+  "transverse": {
+    "elimination": {
+      "eliminated_z_generators": [
+        "G",
+        "L"
+      ],
+      "remaining_metric_identity": "k*rho*(ell_minus-ell)/2"
+    },
+    "frame_example": {
+      "raw_B_second_difference": "-38/13",
+      "q_yz": 0,
+      "fixed_upper_T23_density": "rho*(F + sigma)",
+      "fixed_material_frame_clock_correction": "rho*sigma_bar*W_prime"
+    }
+  },
+  "stretch_stationarity": {
+    "determinant": "-a**2*k",
+    "finite_update": {
+      "p": "-k*(2*B*a**2 - 2*B*a + a**3*k - 4*a**2*b - a**2*k + a*b**2*k + 2*a*b - b**2*k)/a",
+      "v": "k*(a**2 - a*b*k + b*k)/a",
+      "r": "-k**2*(a - 1)/a",
+      "w": "b*k*(2*A + 2*a**2 - 2*a*b*k + a*k - 2*a + 2*b*k - k)/(2*a)",
+      "l": "k*(-A*a + 2*A + a**2 - a*b*k - 2*a + b*k)/(2*a)",
+      "g": "2*b*k*(a - 1)"
+    },
+    "smooth_limits": [
+      "2*a*b*mu",
+      "a*mu",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "low_z_T02": "b*(a*b*mu*y**2 - 1)",
+    "nonidentically_zero_rows_before_update": [
+      17,
+      18,
+      19,
+      20,
+      23,
+      24,
+      25,
+      26
+    ]
+  },
+  "stretch_charges": {
+    "normalized_Hamiltonians": [
+      "-F*(B**2*mu*r2 + ra)",
+      "A*J*(-2*A*B*mu*r2 + rb)",
+      "F*J*(-2*A*B*mu*r2 + rb)"
+    ],
+    "retained_words": 1404,
+    "order_difference": "F*J*R*T",
+    "oriented_Gauss_density": "A*B**2*mu*y**2 - B",
+    "bracket_charge_rate": "F*J*(2*A*B*mu*y**2 - 1)",
+    "parameter_brackets": [
+      "[X,Y]=C",
+      "[X,C]=0",
+      "[Y,C]=0"
+    ]
+  },
+  "normal_flux": {
+    "fixed_map": {
+      "group_outputs": 1404,
+      "root_coframe_components": 16,
+      "vertex_phases": [
+        "0",
+        "1/5",
+        "2/5",
+        "3/5",
+        "4/5",
+        "1",
+        "6/5",
+        "7/5",
+        "8/5",
+        "9/5",
+        "2"
+      ]
+    },
+    "fine_rooted_readout": "-eps*f + m",
+    "signed_area_velocity": "-J*chi*mu*(z - 1)*(z + 1)*sqrt(-2*mu*z + 1)/(sqrt(-J**2 - 2*mu*z + 1)*sqrt(-J**2*z**2 - J**2 - 2*mu*z + 1))"
+  },
+  "diagonal_wave": {
+    "coframe_coefficients": {
+      "c2": "1/2",
+      "c3": "-1/2",
+      "c0": "0"
+    },
+    "stationary_rows": 40,
+    "wrong_coframe_rows": [
+      17,
+      19,
+      23,
+      25
+    ],
+    "coframe_refinement_difference": "-2*h*lambda*(x2 - x3)"
+  },
+  "polarization_stationarity": {
+    "degree_bound": 10,
+    "nodes": 66,
+    "coframe_rows": 12000,
+    "link_rows": 3402,
+    "incoming_momenta": 1458
+  },
+  "polarization_charges": [
+    {
+      "sites": [
+        [
+          2,
+          1,
+          -1,
+          2
+        ],
+        [
+          2,
+          2,
+          -1,
+          1
+        ]
+      ],
+      "face_slot_counts": [
+        5,
+        5
+      ],
+      "rejected_wrong_anchor_components": 31,
+      "degree_bound": 20,
+      "nodes": 231,
+      "newton": [
+        {
+          "0,0": "2560001/10240000",
+          "0,1": "-1/80"
+        },
+        {
+          "0,0": "2560001/10240000",
+          "0,1": "-317/25600",
+          "0,2": "3/12800",
+          "2,0": "1/1280000"
+        }
+      ],
+      "jacobian": "-1/204800000"
+    },
+    {
+      "sites": [
+        [
+          3,
+          1,
+          -1,
+          2
+        ],
+        [
+          3,
+          2,
+          -1,
+          1
+        ]
+      ],
+      "face_slot_counts": [
+        5,
+        5
+      ],
+      "rejected_wrong_anchor_components": 34,
+      "degree_bound": 20,
+      "nodes": 231,
+      "newton": [
+        {
+          "0,0": "2560001/10240000",
+          "0,1": "3/25600",
+          "0,2": "3/12800",
+          "2,0": "1/1280000"
+        },
+        {
+          "0,0": "2560001/10240000",
+          "0,1": "963/25600",
+          "0,2": "3/12800",
+          "1,0": "1/1280000",
+          "2,0": "1/1280000"
+        }
+      ],
+      "jacobian": "-3/204800000"
+    }
+  ],
+  "braid_history": {
+    "sectors": [
+      {
+        "sector": 0,
+        "left": [
+          "1",
+          "1",
+          "1/5"
+        ],
+        "right": [
+          "1/5",
+          "1/5",
+          "1/5"
+        ],
+        "final_return_with_record": [
+          "1",
+          "17/25"
+        ]
+      },
+      {
+        "sector": 5,
+        "left": [
+          "1",
+          "1",
+          "1/5"
+        ],
+        "right": [
+          "1/5",
+          "1/5",
+          "1/5"
+        ],
+        "final_return_with_record": [
+          "1",
+          "17/25"
+        ]
+      },
+      {
+        "sector": 8,
+        "left": [
+          "1",
+          "1",
+          "1/5"
+        ],
+        "right": [
+          "1/5",
+          "1/5",
+          "1/5"
+        ],
+        "final_return_with_record": [
+          "1",
+          "17/25"
+        ]
+      },
+      {
+        "sector": 13,
+        "left": [
+          "1",
+          "1",
+          "1/5"
+        ],
+        "right": [
+          "1/5",
+          "1/5",
+          "1/5"
+        ],
+        "final_return_with_record": [
+          "1",
+          "17/25"
+        ]
+      },
+      {
+        "sector": 16,
+        "left": [
+          "1",
+          "1",
+          "1/5"
+        ],
+        "right": [
+          "1/5",
+          "1/5",
+          "1/5"
+        ],
+        "final_return_with_record": [
+          "1",
+          "17/25"
+        ]
+      },
+      {
+        "sector": 21,
+        "left": [
+          "1",
+          "1",
+          "1/5"
+        ],
+        "right": [
+          "1/5",
+          "1/5",
+          "1/5"
+        ],
+        "final_return_with_record": [
+          "1",
+          "17/25"
+        ]
+      },
+      {
+        "sector": 24,
+        "left": [
+          "1",
+          "1",
+          "1/5"
+        ],
+        "right": [
+          "1/5",
+          "1/5",
+          "1/5"
+        ],
+        "final_return_with_record": [
+          "1",
+          "17/25"
+        ]
+      },
+      {
+        "sector": 29,
+        "left": [
+          "1",
+          "1",
+          "1/5"
+        ],
+        "right": [
+          "1/5",
+          "1/5",
+          "1/5"
+        ],
+        "final_return_with_record": [
+          "1",
+          "17/25"
+        ]
+      }
+    ]
+  }
+}

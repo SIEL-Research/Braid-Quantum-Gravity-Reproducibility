@@ -1,0 +1,124 @@
+{
+  "version": "1.3",
+  "parent_index": "../v1.2/statement_map.json",
+  "numbering": "printed equation labels in the review manuscript",
+  "entries": [
+    {
+      "equations": [
+        "W1"
+      ],
+      "pdf_page": 15,
+      "claim": "Stationary pp-wave embedding and retained coarse transport",
+      "code": [
+        "affine_stencil.py",
+        "translated.py",
+        "layer_coefficients.json"
+      ],
+      "analytic": "The extra transport is proportional to the integral of the shear density."
+    },
+    {
+      "equations": [
+        "W2",
+        "W3",
+        "W4"
+      ],
+      "pdf_page": 16,
+      "claim": "Cap potential and Hamiltonian clock-shear bracket at zero transverse offset",
+      "code": [
+        "two_clocks.py",
+        "source_core.py"
+      ],
+      "analytic": "The shear label remains a zero-integral density and Jacobi follows from its Lie derivative."
+    },
+    {
+      "equations": [
+        "W5"
+      ],
+      "pdf_page": 17,
+      "claim": "Finite phase-clock order and upper-wall charge difference",
+      "code": [
+        "order.py",
+        "translated.py"
+      ],
+      "analytic": "Flows must remain on the constant part of the clock profile. Translation is checked at fixed transport densities."
+    },
+    {
+      "equations": [
+        "W6"
+      ],
+      "pdf_page": 17,
+      "claim": "Adjacent metric shears agree on the restricted transverse-link sector",
+      "code": [
+        "transverse_stencil.py",
+        "transverse.py"
+      ],
+      "analytic": "The two transverse links take values in the stated commuting null-rotation subgroup."
+    },
+    {
+      "equations": [
+        "W7",
+        "W8",
+        "W9"
+      ],
+      "pdf_page": 18,
+      "claim": "Order of stretch and tilt, lower-wall potential and three Hamiltonian charges",
+      "code": [
+        "stretch_stationarity.py",
+        "stretch_charges.py",
+        "source_core.py",
+        "retained_paths.json"
+      ],
+      "analytic": "Compact zero-mean F, K=F\u2032, positive stretch and fixed phase on the specified curved family. All brackets use the oriented lower wall."
+    },
+    {
+      "equations": [
+        "E1",
+        "E2"
+      ],
+      "pdf_page": 37,
+      "claim": "Equal retained transports, opposite area velocities and a refined transport readout",
+      "code": [
+        "normal_flux.py",
+        "retained_paths.json"
+      ],
+      "analytic": "Bump vanishes at every coarse vertex and is constant on the observation patch. The area velocity uses the geometric normal."
+    },
+    {
+      "equations": [],
+      "pdf_page": 38,
+      "claim": "Diagonal Brinkmann background in Appendix C.4",
+      "code": [
+        "diagonal_wave.py",
+        "source_core.py"
+      ],
+      "analytic": "Exact h-dependent coframe on the relative boundary problem and five-to-one composition of the longitudinal links."
+    },
+    {
+      "equations": [
+        "E3"
+      ],
+      "pdf_page": 38,
+      "claim": "Two low-wall Lorentz invariants recover two local amplitudes on two slices",
+      "code": [
+        "polarization_stationarity.py",
+        "polarization_charges.py",
+        "polarization_profiles.json",
+        "polarization_grid.npz"
+      ],
+      "analytic": "Open grid at spacing 1/5; fixed two-polarization profiles and the branch near zero amplitude."
+    },
+    {
+      "equations": [
+        "E4"
+      ],
+      "pdf_page": 38,
+      "claim": "Intermediate measurement on two finite braid histories",
+      "code": [
+        "braid_history.py",
+        "../v1.2/crossings.json"
+      ],
+      "analytic": "Eight signed representatives, one specified projective instrument. The manuscript leaves its coupling to a vacuum wall charge open."
+    }
+  ],
+  "manuscript": "4 December 2026 English author-review draft, 42 pages"
+}

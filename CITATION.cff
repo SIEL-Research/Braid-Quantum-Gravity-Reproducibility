@@ -1,11 +1,9 @@
 cff-version: 1.2.0
-message: "Please cite the v1.0 preprint and this evidence and reproduction package."
-title: "Subjectivity-Intersection Braid Quantum Gravity v1.0: Evidence and Reproduction Package"
+message: "Please cite the version-specific preprint used and identify the commit of this reproduction package."
+title: "Subjectivity-Intersection Braid Quantum Gravity: Evidence and Reproduction Package"
 type: software
 authors:
   - family-names: Watanabe
     given-names: Satoru
-version: 1.0
-date-released: 2026-09-29
 repository-code: "https://github.com/SIEL-Research/Braid-Quantum-Gravity-Reproducibility"
 license: Apache-2.0

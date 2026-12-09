@@ -16,8 +16,8 @@
     },
     {
       "path": "CITATION.cff",
-      "sha256": "d94c6521960085a77f076f56a81d78e4d52bfeba5ec4d6edb91b9862bde9d8e1",
-      "size_bytes": 425
+      "sha256": "bb2d1d26664eaf1d7c480c80011336ab2d69d06a23dccc43c7b9f1d756981208",
+      "size_bytes": 408
     },
     {
       "path": "CLAIM_TEST_MAP.md",
@@ -41,8 +41,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "cf260a5d9c0d23074c47efd6ce4df438b6777bb266bc37829dd666ab7bb576c8",
-      "size_bytes": 5964
+      "sha256": "2956d7749acc0907983a20a63bb75598a84a87a32f2e2d6b44a513986886f9a2",
+      "size_bytes": 6400
     },
     {
       "path": "THEOREM_EVIDENCE_INDEX_v1.0.md",
