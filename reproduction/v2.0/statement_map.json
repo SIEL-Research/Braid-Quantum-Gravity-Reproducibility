@@ -1,0 +1,61 @@
+{
+  "T1": {
+    "section": "3.4",
+    "scripts": [
+      "model.py",
+      "run.py"
+    ],
+    "groups": [
+      "operators"
+    ],
+    "checks": "Pointing and joint reconstruction, eight 25-column identities"
+  },
+  "T2": {
+    "section": "3.5",
+    "scripts": [
+      "model.py",
+      "run.py",
+      "spectral.py"
+    ],
+    "groups": [
+      "receiver",
+      "selection",
+      "spectral"
+    ],
+    "checks": "Event eigenlines, signs, ranks and condition removal"
+  },
+  "T3": {
+    "section": "12",
+    "scripts": [
+      "wall_check.py",
+      "model.py",
+      "../v1.3/stretch_charges.py"
+    ],
+    "groups": [
+      "chart"
+    ],
+    "checks": "Fixed time axis, local reflection, frame variation and wall work coefficients"
+  },
+  "T4": {
+    "section": "C.6",
+    "scripts": [
+      "run.py",
+      "model.py",
+      "../v1.3/braid_history.py"
+    ],
+    "groups": [
+      "histories"
+    ],
+    "checks": "Optional averaged channel and marked histories"
+  },
+  "T5": {
+    "section": "C.6",
+    "scripts": [
+      "contrast.py"
+    ],
+    "groups": [
+      "contrast"
+    ],
+    "checks": "Fixed input, label probabilities, orthogonal output and projection"
+  }
+}

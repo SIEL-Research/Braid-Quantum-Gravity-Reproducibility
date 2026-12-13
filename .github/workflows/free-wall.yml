@@ -1,4 +1,4 @@
-name: Free-wall reproduction
+name: Free-wall and braid selection reproduction
 on: [push, pull_request]
 
 jobs:
@@ -10,6 +10,8 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: reproduction/v1.3/requirements.txt
-      - run: python -m pip install -r reproduction/v1.3/requirements.txt
-      - run: python reproduction/v1.3/verify.py
+          cache-dependency-path: |
+            reproduction/v1.3/requirements.txt
+            reproduction/v2.0/requirements.txt
+      - run: python -m pip install -r reproduction/v2.0/requirements.txt
+      - run: python reproduction/v2.0/verify.py
