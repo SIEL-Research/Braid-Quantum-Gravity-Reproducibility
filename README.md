@@ -14,6 +14,20 @@ The paper and the reproduction package have different roles:
 The [preprint series is archived on Zenodo](https://doi.org/10.5281/zenodo.23047902).
 Use the version-specific paper record for manuscript citations.
 
+## Version 2.1 — run all published checks
+
+Use the [v2.1 guide](reproduction/v2.1/README.md) for setup, the
+equation map and the analytic proof references. Start with the full
+checkout and a fresh Python 3.12 environment outside the repository.
+Run these commands at the repository root.
+
+    python -m pip install -r reproduction/v2.1/requirements.txt
+    python reproduction/v2.1/verify.py
+
+This runs the original source and evidence suite, the v1.2 pointing and
+shift examples, all eleven v1.3 calculations and the v2.0 checks for
+T1–T5. The individual commands below remain available for narrower runs.
+
 ## Version 2.0 braid selection and shared spacetime
 
 The [v2.0 reproduction guide](reproduction/v2.0/README.md) maps equations

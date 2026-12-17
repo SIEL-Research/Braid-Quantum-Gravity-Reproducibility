@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the version-specific preprint used and identify the commit of this reproduction package."
 title: "Subjectivity-Intersection Braid Quantum Gravity: Evidence and Reproduction Package"
 type: software
+version: "2.1"
 authors:
   - family-names: Watanabe
     given-names: Satoru
